@@ -89,7 +89,7 @@ rooms.forEach(room => {
         clearInterval(interval);
         alert(`${room.name} の時間が終了しました！`);
       }
-    }, 1000); // per detik untuk testing, nanti ganti 60000 untuk 1 menit
+    }, 60000); // 60000 ms = 1 menit
   });
 
   document.getElementById(`${room.id}-stop`).addEventListener("click", () => {
