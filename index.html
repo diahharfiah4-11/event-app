@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>イベントルーム管理アプリ</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>イベントルーム管理</h1>
+
+  <div id="rooms-container"></div>
+
+  <div id="qrcode-container">
+    <p>アプリアクセス用QRコード</p>
+    <canvas id="qrcode"></canvas>
+  </div>
+
+  <!-- QRCode library -->
+  <script src="https://cdn.jsdelivr.net/npm/qrcode/build/qrcode.min.js"></script>
+  <!-- Script utama -->
+  <script type="module" src="script.js"></script>
+</body>
+</html>
